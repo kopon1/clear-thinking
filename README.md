@@ -90,6 +90,10 @@ It's also tuned for **voice**: lead with the answer, cut the stock phrases and h
 
 See [build login, or use a service?](examples/build-or-buy.md) for one decision worked through from start to finish.
 
+More examples:
+
+- [Launch now, or wait a month?](examples/launch-now-or-wait.md)
+
 ## License
 
 MIT © 2026 Justine Ladlad ([@kopon1](https://github.com/kopon1))
