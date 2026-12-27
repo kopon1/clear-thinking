@@ -28,12 +28,6 @@ The skill is manual-only by design. You reach for it when a call is actually wor
 ### npx skills
 
 ```
-npx skills add git@github.com:kopon1/clear-thinking.git
-```
-
-Instead of ssh, if you prefer to use https:
-
-```
 npx skills add https://github.com/kopon1/clear-thinking
 ```
 
