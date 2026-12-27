@@ -92,6 +92,10 @@ See [build login, or use a service?](examples/build-or-buy.md) for one decision 
 
 More examples:
 
+- [Keep a feature, or drop it?](examples/keep-or-drop-a-feature.md)
+
+More examples:
+
 - [Hire someone, or do it yourself?](examples/hire-or-do-it-yourself.md)
 
 More examples:
