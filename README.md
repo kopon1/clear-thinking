@@ -86,6 +86,10 @@ Two things make it more than a checklist:
 
 It's also tuned for **voice**: lead with the answer, cut the stock phrases and hedging stacks, prefer concrete numbers over "certain considerations." Precision wins over polish — it won't drop a real caveat to sound smooth.
 
+## Example
+
+See [build login, or use a service?](examples/build-or-buy.md) for one decision worked through from start to finish.
+
 ## License
 
 MIT © 2026 Justine Ladlad ([@kopon1](https://github.com/kopon1))
