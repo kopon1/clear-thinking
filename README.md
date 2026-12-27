@@ -92,6 +92,10 @@ See [build login, or use a service?](examples/build-or-buy.md) for one decision 
 
 More examples:
 
+- [Rewrite it, or repair it?](examples/rewrite-or-repair.md)
+
+More examples:
+
 - [Launch now, or wait a month?](examples/launch-now-or-wait.md)
 
 ## License
