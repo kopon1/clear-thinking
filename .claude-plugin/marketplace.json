@@ -9,7 +9,7 @@
       "name": "clear-thinking",
       "source": "./",
       "description": "A deliberate decision-making skill for coding agents — separates facts from assumptions, hunts blind spots with a pre-mortem, applies fitting thinking lenses, and returns a straight recommendation in non-slop prose. Manual-only by design.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Justine Ladlad",
         "url": "https://github.com/kopon1"
